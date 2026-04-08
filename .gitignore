@@ -1,0 +1,9 @@
+﻿__pycache__/
+*.py[cod]
+venv/
+ENV/
+.streamlit/
+memscholar_db/
+*.db
+.env
+temp_graph.html
